@@ -31,6 +31,6 @@ Route::prefix('profile')->group(function (){
 
 // Fallback
 Route::fallback(function() {
-    return 'Tangina mo';
+    return view('fallback');    
 });
 
